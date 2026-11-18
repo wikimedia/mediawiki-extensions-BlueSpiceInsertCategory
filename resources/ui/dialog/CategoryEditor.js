@@ -81,7 +81,7 @@
 				const result = response.results[ i ];
 				if ( result.category_is_explicit === true ) {
 					selected.push( result.category_title );
-				} else {
+				} else if ( result.category_is_tracking !== true ) {
 					implicit.push( {
 						title: result.category_title,
 						href: result.category_link
