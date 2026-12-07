@@ -11,7 +11,7 @@
 	"descriptionmsg": "bs-insertcategory-desc",
 	"type": "bluespice",
 	"requires": {
-		"MediaWiki": ">= 1.39.0",
+		"MediaWiki": ">= 1.47.0",
 		"extensions": {
 			"BlueSpiceFoundation": ">= 4.3"
 		}
